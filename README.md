@@ -6,7 +6,8 @@ Before launch: put the Steam link in `index.html` (hero and the last section, wh
 
 ## What is where
 - `index.html`: the text. `style.css`: the look. The page is a cut through the ground: topsoil, clay, sand, rock.
-- `img/`: machine pictures are renders of the game's own models, made by `Tools/GroupPicture/site.sh` in `digging-sandbox`. The page says so in the footer; change that line when real screenshots replace them. `hero-phone.webp` is the hero on phones.
+- `img/dozer.webp` and `img/game-*.webp` are real screenshots from test round 130 (Dec 24 2026), only cropped and scaled. Each says "In-game screenshot" on the page.
+- The other pictures in `img/` are renders of the game's own models, made by `Tools/GroupPicture/site.sh` in `digging-sandbox`. The page says so in the footer; mark a picture as an in-game screenshot when a real one replaces it. `hero-phone.webp` is the hero on phones.
 - `img/soil-*.webp` are the game's ground photos (Poly Haven and ambientCG, CC0), darkened; `img/edge*.svg` are the ragged edges between the layers.
 - `fonts/`: Sofia Sans and Sofia Sans Extra Condensed (SIL Open Font License, `OFL.txt`).
 - Prices, depths and other numbers come from the game's code and vault. Check them when the game changes.
