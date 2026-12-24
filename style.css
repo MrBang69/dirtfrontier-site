@@ -68,6 +68,7 @@ dd{margin:0;font:800 2.5rem/1 var(--head);color:var(--yellow)}
 .game img{width:100%;border-radius:3px}
 .game figcaption{margin-top:.8rem;font-size:1.0625rem}
 .machine .shot{margin-top:.4rem;font-size:1.0625rem;opacity:.85}
+.bridge{margin-top:2.2rem}
 .modes{margin-top:4rem}
 .modes h3:first-child{margin-top:0}
 
