@@ -4,116 +4,190 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dirt Frontier: Heavy Duty Sandbox</title>
-<meta name="claude:search" content="Landing page for Dirt Frontier, a heavy equipment digging sandbox game coming to Steam. Dark theme with yellow hazard-stripe accents, a hero with the game logo, feature cards, machine renders and wishlist and Discord buttons.">
-<meta name="description" content="Run your own earthmoving company. Dig through layered ground with excavators, dozers, loaders and dump trucks, take paid jobs, or shape the land in sandbox. Coming to Steam.">
+<meta name="description" content="Run your own earthmoving company. Dig through layered ground with an excavator, dozer, wheel loader and dumper, take paid jobs, or shape the land in Sandbox. Coming to Steam in Early Access.">
 <link rel="canonical" href="https://dirtfrontier.com/">
 <link rel="icon" href="img/favicon.png">
+<meta name="theme-color" content="#2b1e15">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Dirt Frontier: Heavy Duty Sandbox">
-<meta property="og:description" content="Dig it. Haul it. Get paid. A digging sandbox with realistic soil and heavy machines. Coming to Steam.">
+<meta property="og:description" content="Dig it. Haul it. Get paid. A digging sandbox with real soil and heavy machines. Coming to Steam in Early Access.">
 <meta property="og:image" content="https://dirtfrontier.com/img/og.jpg">
 <meta property="og:url" content="https://dirtfrontier.com/">
 <meta name="twitter:card" content="summary_large_image">
-<style>
-:root{--y:#FFD427;--o:#F68B00;--k:#1D1612;--bg:#17120e;--card:#241c15;--tx:#f3ece4;--mu:#b9ab9b}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--tx);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-img{max-width:100%;display:block;height:auto}
-a{color:var(--y)}
-.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
-.stripe{height:14px;background:repeating-linear-gradient(-45deg,var(--y) 0 18px,var(--k) 18px 36px)}
-.hero{position:relative;min-height:88vh;display:grid;place-items:center;text-align:center;background:linear-gradient(rgba(23,18,14,.35),rgba(23,18,14,.85)),url(img/hero.webp) center/cover;padding:48px 20px}
-.hero img.logo{width:min(420px,76vw);margin:0 auto 18px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.6))}
-.sub{max-width:640px;margin:14px auto 28px;font-size:1.1rem;text-shadow:0 1px 8px #000}
-.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;padding:14px 28px;border-radius:8px;font-weight:800;text-decoration:none;text-transform:uppercase;letter-spacing:.04em;border:3px solid var(--k)}
-.btn.p{background:linear-gradient(var(--y),var(--o));color:var(--k)}
-.btn.s{background:var(--card);color:var(--tx);border-color:#4a3b2c}
-.btn.off{background:#3a3128;color:#9b8f80;border-color:#2a231c;cursor:not-allowed;user-select:none}
-.btn.off:hover{transform:none;outline:0}
-.btn:hover,.btn:focus-visible{transform:translateY(-2px);outline:3px solid #fff}
-.note{margin-top:14px;font-size:.9rem;color:var(--mu)}
-section{padding:72px 0}
-h2{font-size:clamp(26px,4vw,38px);color:var(--y);text-transform:uppercase;margin-bottom:12px;line-height:1.15}
-.lead{max-width:760px;color:var(--mu);font-size:1.1rem;margin-bottom:36px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid #382c20;border-radius:10px;padding:22px}
-.card h3{color:var(--o);margin-bottom:6px;font-size:1.1rem}
-.card p{color:var(--mu);font-size:.97rem}
-.alt{background:#1e1812}
-.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.shots img{border-radius:10px;border:1px solid #382c20;width:100%}
-.shots .wide{grid-column:1/-1}
-figcaption{font-size:.85rem;color:var(--mu);margin-top:6px}
-.cta{text-align:center}
-footer{border-top:1px solid #382c20;padding:34px 0;color:var(--mu);font-size:.9rem;text-align:center}
-footer a{margin:0 10px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
-</style>
+<link rel="preload" href="fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to the page</a>
+
 <header class="hero">
-  <div>
-    <h1><img class="logo" src="img/logo.webp" width="900" height="905" alt="Dirt Frontier: Heavy Duty Sandbox"></h1>
-    <p class="sub">Dig it. Haul it. Get paid. Run an earthmoving company with excavators, dozers, loaders and dump trucks, in a ground simulation that behaves like real life.</p>
-    <div class="btns">
-      <span class="btn p off" role="link" aria-disabled="true" tabindex="-1">Coming Soon on Steam</span>
-      <a class="btn s" href="https://discord.gg/HHjVkZ82VH" rel="noopener">Join the Discord</a>
-    </div>
-    <p class="note">Coming to Steam in Early Access</p>
+  <picture>
+    <source media="(max-width:820px)" srcset="img/hero-phone.webp" width="1000" height="800">
+    <img class="hero-pic" src="img/hero.webp" width="2560" height="1440" fetchpriority="high" alt="The excavator loads the dumper in a dig, with more machines at work behind">
+  </picture>
+  <div class="hero-text">
+    <h1><img src="img/logo.webp" width="900" height="905" alt="Dirt Frontier: Heavy Duty Sandbox"></h1>
+    <p>Dig it. Haul it. Get paid. Run your own earthmoving company in ground that behaves like the real thing.</p>
+    <a class="btn" href="https://discord.gg/HHjVkZ82VH" rel="noopener">Join the Discord</a>
+    <p class="status">Coming to Steam in Early Access</p>
   </div>
 </header>
-<div class="stripe" aria-hidden="true"></div>
 
-<section>
+<main id="main">
+<section class="layer top" id="machines">
+  <span class="tag" aria-hidden="true">Topsoil</span>
   <div class="wrap">
-    <h2>Ground simulation that behaves like real life</h2>
-    <p class="lead">Dirt Frontier is a sandbox digging game about realistic soil and heavy machines. Start a small earthmoving company with a few thousand dollars, an old yard and four machines, then take jobs, earn money and grow. Or skip the business and open a sandbox to reshape the land however you like. Soil is never created or destroyed: every load you dig is the same soil you dump somewhere else.</p>
-    <div class="grid">
-      <div class="card"><h3>Layered soil</h3><p>Topsoil, clay, sand and gravel over bedrock. Each type digs, piles and drains differently. Steep walls slump to their natural angle.</p></div>
-      <div class="card"><h3>Water, rain and mud</h3><p>Dig below the water table and the pit floods. Rain turns the ground to mud and can make trench walls cave in. Rent a pump to stay dry.</p></div>
-      <div class="card"><h3>A fleet of machines</h3><p>An excavator with full lever controls, a dump truck, a dozer with a floating blade, a wheel loader, plus a rock crusher and screening plant.</p></div>
-      <div class="card"><h3>Blast, crush and sell</h3><p>Hit bedrock? Blast it loose with dynamite, crush it, then sell the gravel or fill a customer's order.</p></div>
-      <div class="card"><h3>Paid jobs and a shop</h3><p>Pick contracts from the job board: pits, trenches, pads and gravel orders. Dig too deep and your pay drops. Spend earnings on machines and upgrades.</p></div>
-      <div class="card"><h3>What's down there?</h3><p>Horseshoes, coins, fossils, the odd gold nugget and a buried time capsule. Cut a power, phone or water line and you get fined.</p></div>
-      <div class="card"><h3>A living site</h3><p>Day and night with work lights, changing weather, hills, a creek basin, a swamp and a quarry. Trees topple when you dig out their roots.</p></div>
-      <div class="card"><h3>Play your way</h3><p>Career or Sandbox, a tutorial, keyboard and mouse or gamepad, rebindable keys, metric or imperial, 8 save slots and autosave.</p></div>
+    <h2>Take the seat</h2>
+    <p class="lead">Every machine is modelled for the game, inside and out. The levers move when you move them, the tracks sink in soft ground, the paint wears with the hours, and all of them burn diesel.</p>
+
+    <figure class="machine first">
+      <img src="img/excavator.webp" width="1600" height="1000" loading="lazy" alt="Orange excavator emptying its bucket beside a cut bank">
+      <figcaption>
+        <h3>Excavator</h3>
+        <p>Two-lever controls in ISO or SAE pattern, with a grade readout in the cab. Pick up its tools yourself with the quick coupler.</p>
+        <dl><div><dt>Digs down to</dt><dd>7.8 m</dd></div><div><dt>Reaches</dt><dd>11.6 m</dd></div></dl>
+      </figcaption>
+    </figure>
+
+    <div class="pair">
+      <figure class="machine">
+        <img src="img/dozer.webp" width="1600" height="1000" loading="lazy" alt="Dozer pushing a heap of soil">
+        <figcaption>
+          <h3>Dozer</h3>
+          <p>40 tonnes behind a blade that tilts, turns and floats, for pushing soil and finishing a surface to grade.</p>
+        </figcaption>
+      </figure>
+      <figure class="machine">
+        <img src="img/dump-truck.webp" width="1600" height="1000" loading="lazy" alt="Articulated dumper with a load in its bed">
+        <figcaption>
+          <h3>Dumper</h3>
+          <p>Bends in the middle and hauls 12 m³. Lamps on the roof tell the excavator when it is full.</p>
+        </figcaption>
+      </figure>
+      <figure class="machine">
+        <img src="img/loader.webp" width="1600" height="1000" loading="lazy" alt="Wheel loader with a full bucket raised">
+        <figcaption>
+          <h3>Wheel loader</h3>
+          <p>Loads trucks, feeds the crusher and carries material. Swap the bucket for a grading bucket or pallet forks.</p>
+        </figcaption>
+      </figure>
+      <figure class="machine">
+        <img src="img/service-truck.webp" width="1600" height="1000" loading="lazy" alt="Service truck with an orange cab and white cabinets">
+        <figcaption>
+          <h3>Service truck</h3>
+          <p>Park it at a dig far from the yard, and the shop delivers there instead.</p>
+        </figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<section class="alt">
+<section class="layer clay" id="ground">
+  <span class="tag" aria-hidden="true">Clay</span>
   <div class="wrap">
-    <h2>The fleet</h2>
-    <p class="lead">Every machine burns diesel, so watch the fuel gauge.</p>
-    <div class="shots">
-      <figure><img src="img/excavator.webp" width="900" height="600" loading="lazy" alt="Excavator"><figcaption>Excavator</figcaption></figure>
-      <figure><img src="img/dozer.webp" width="900" height="600" loading="lazy" alt="Dozer"><figcaption>Dozer</figcaption></figure>
-      <figure><img src="img/dump-truck.webp" width="900" height="600" loading="lazy" alt="Dump truck"><figcaption>Dump truck</figcaption></figure>
-      <figure><img src="img/loader.webp" width="900" height="600" loading="lazy" alt="Wheel loader"><figcaption>Wheel loader</figcaption></figure>
-    </div>
-    <!-- TODO: replace renders with real in-game screenshots (1920x1080) when available -->
-  </div>
-</section>
-
-<section class="cta">
-  <div class="wrap">
-    <h2>Get ready to dig</h2>
-    <p class="lead" style="margin-inline:auto">Dirt Frontier is coming to Steam in Early Access. Join the Discord to follow development and help shape what we build next.</p>
-    <div class="btns">
-      <span class="btn p off" role="link" aria-disabled="true" tabindex="-1">Coming Soon on Steam</span>
-      <a class="btn s" href="https://discord.gg/HHjVkZ82VH" rel="noopener">Join the Discord</a>
+    <h2>Every bucket is the same soil you dug</h2>
+    <p class="lead">Nothing appears or disappears. What leaves the trench ends up in the bucket, the dumper, the pile or the road you build with it.</p>
+    <div class="facts">
+      <div><h3>Layers that behave differently</h3><p>Topsoil, clay, sand and rock each dig, pile and drain in their own way. Steep walls slump until they reach the angle the soil can hold.</p></div>
+      <div><h3>Water goes where it can</h3><p>The river runs, rain soaks in, and a pit below the water table fills up. Dig a channel, build a dam, or rent a pump.</p></div>
+      <div><h3>Mud is a problem</h3><p>Wet ground ruts under tracks and tyres and takes your grip away. Lay pipes and bridges to keep a road open.</p></div>
+      <div><h3>Mind what’s buried</h3><p>Hit a power, phone or water line and you pay for the repair. Dig carefully and you may find old coins, fossils or a time capsule.</p></div>
     </div>
   </div>
 </section>
 
-<footer>
-  <div class="wrap">
-    <p><span aria-disabled="true" style="opacity:.5">Steam: Coming Soon</span><a href="https://discord.gg/HHjVkZ82VH" rel="noopener">Discord</a></p>
-    <p style="margin-top:10px">&copy; 2026 Northern Iron Studio. Developed and published by Northern Iron Studio.</p>
-    <p style="margin-top:6px">Dirt Frontier. No tracking, no cookies.</p>
+<section class="layer sand" id="map">
+  <span class="tag" aria-hidden="true">Sand</span>
+  <div class="wrap map-grid">
+    <div>
+      <h2>One square kilometre to shape</h2>
+      <p class="lead">River country has mountains, a dense forest, a swamp and a river from edge to edge. There are no finished roads. You build them.</p>
+      <h3>Career</h3>
+      <p>Start with $8,000, an excavator and a dumper. Dig pits and trenches, build pads and fill gravel orders. Clean work pays a bonus, digging past the line costs you. Finished jobs raise your company through five levels and open more machines.</p>
+      <h3>Sandbox</h3>
+      <p>All four main machines, ten million dollars and no goals.</p>
+    </div>
+    <figure class="map">
+      <div class="map-pic">
+        <img src="img/map.webp" width="1400" height="1400" loading="lazy" alt="Map of River country: forest in the west, mountains and a quarry in the north, a river winding from west to east through a swamp">
+        <span style="left:17%;top:25%">Forest</span>
+        <span style="left:42%;top:6%">Mountains</span>
+        <span style="left:66%;top:21%">Quarry</span>
+        <span style="left:50%;top:49.5%">Start</span>
+        <span style="left:66%;top:41%">Sell station</span>
+        <span style="left:43%;top:71%">Swamp</span>
+        <span style="left:9%;top:43.5%">River</span>
+      </div>
+      <figcaption>The map in the game, 1,000 by 1,000 metres. Where the ore lies is for you to find.</figcaption>
+    </figure>
   </div>
-</footer>
+</section>
+
+<section class="layer rock" id="rock">
+  <span class="tag" aria-hidden="true">Rock</span>
+  <div class="wrap">
+    <h2>When the bucket stops, drill</h2>
+    <p class="lead">No bucket digs solid rock. Drill a round of holes, load them with dynamite and stand back, or break it loose with the hydraulic hammer. Tunnels hold, so you can blast your way into the mountain.</p>
+
+    <figure class="tools">
+      <img src="img/tools.webp" width="1800" height="700" loading="lazy" alt="Seven excavator tools in a row: digging bucket, grading bucket, trenching bucket, sorting claw, tiltrotator, hydraulic hammer and rock drill">
+      <figcaption>The excavator’s tools, left to right: digging, grading and trenching buckets, sorting claw, tiltrotator, hydraulic hammer and rock drill.</figcaption>
+    </figure>
+
+    <div class="pair">
+      <figure class="machine">
+        <img src="img/crusher.webp" width="1600" height="1000" loading="lazy" alt="Tracked rock crusher with a pile of gravel under its conveyor">
+        <figcaption>
+          <h3>Rock crusher</h3>
+          <p>Tip in boulders, get gravel. It drives on its own tracks and folds up for the move. One stands ready in the quarry.</p>
+        </figcaption>
+      </figure>
+      <figure class="machine">
+        <img src="img/screener.webp" width="1600" height="1000" loading="lazy" alt="Tracked screening plant with three piles of sorted material">
+        <figcaption>
+          <h3>Screening plant</h3>
+          <p>Sorts mixed soil into gravel, sand and dirt, each on its own pile.</p>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="ore">
+      <div>
+        <h3>There is ore down there</h3>
+        <p>Coal lies shallow and iron sits behind solid rock. Copper and gold are deeper, and the gold pit has to be drained. Haul it to the sell station and tip it in.</p>
+      </div>
+      <table>
+        <caption>What the sell station pays</caption>
+        <thead><tr><th scope="col">Material</th><th scope="col">Depth</th><th scope="col">Per m³</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Gravel</th><td>from the crusher</td><td>$38</td></tr>
+          <tr><th scope="row">Coal</th><td>2 to 5 m</td><td>$60</td></tr>
+          <tr><th scope="row">Iron</th><td>2.5 to 7.5 m</td><td>$110</td></tr>
+          <tr><th scope="row">Copper</th><td>4 to 8 m</td><td>$180</td></tr>
+          <tr><th scope="row">Gold</th><td>8 to 11 m</td><td>$900</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="layer deep" id="join">
+  <div class="wrap end">
+    <h2>Follow the dig</h2>
+    <p class="lead">Dirt Frontier is in development for Windows PC and comes to Steam in Early Access. The Discord gets news first, and what players say there helps decide what we build next.</p>
+    <a class="btn" href="https://discord.gg/HHjVkZ82VH" rel="noopener">Join the Discord</a>
+    <ul>
+      <li>Keyboard and mouse or gamepad, with keys you can change</li>
+      <li>English, Norwegian and German</li>
+      <li>Metric or imperial units</li>
+      <li>Tutorial, 8 save slots and autosave</li>
+    </ul>
+  </div>
+  <footer class="wrap">
+    <p>Pictures are renders of the models in the game, not gameplay screenshots. Prices and numbers may change during development.</p>
+    <p>&copy; 2026 Northern Iron Studio. No tracking, no cookies.</p>
+  </footer>
+</section>
+</main>
 </body>
 </html>

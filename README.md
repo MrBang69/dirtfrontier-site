@@ -2,10 +2,19 @@
 
 Static one-page site for https://dirtfrontier.com, served by GitHub Pages (branch `main`, folder `/`). No build step, no tracking.
 
-Edit before launch: the Steam link (`store.steampowered.com`) in `index.html` (search the TODO comments). Swap the renders in `img/` for real gameplay screenshots. Do not delete `CNAME`.
+Before launch: put the Steam link in `index.html` (hero and the last section, where it says "Coming to Steam in Early Access"). Do not delete `CNAME`.
+
+## What is where
+- `index.html`: the text. `style.css`: the look. The page is a cut through the ground: topsoil, clay, sand, rock.
+- `img/`: machine pictures are renders of the game's own models, made by `Tools/GroupPicture/site.sh` in `digging-sandbox`. The page says so in the footer; change that line when real screenshots replace them. `hero-phone.webp` is the hero on phones.
+- `img/soil-*.webp` are the game's ground photos (Poly Haven and ambientCG, CC0), darkened; `img/edge*.svg` are the ragged edges between the layers.
+- `fonts/`: Sofia Sans and Sofia Sans Extra Condensed (SIL Open Font License, `OFL.txt`).
+- Prices, depths and other numbers come from the game's code and vault. Check them when the game changes.
+
+To see it: `python3 -m http.server` in this folder. Opened straight from disk, the ragged edges may not show.
 
 ## Swapping the logo
-Replace `img/logo.webp` (shown in the hero, `index.html` line ~57, 900x905) with the new logo under the same file name; if its shape differs, change `width` and `height` there too. Also update `img/favicon.png` (small icon) and `img/og.jpg` (social share image, 1200x630) if they show the old logo.
+Replace `img/logo.webp` (900x905) under the same name; if its shape differs, change `width` and `height` in `index.html`. Also update `img/favicon.png` and `img/og.jpg` (share image, 1200x630).
 
 ## DNS for dirtfrontier.com (at the registrar)
 | Type | Host | Value |
