@@ -64,6 +64,13 @@ dt{font-size:1rem}
 dd{margin:0;font:800 2.5rem/1 var(--head);color:var(--yellow)}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:3.2rem 2.2rem}
 
+.shots{margin-top:3rem}
+.game img{width:100%;border-radius:3px}
+.game figcaption{margin-top:.8rem;font-size:1.0625rem}
+.machine .shot{margin-top:.4rem;font-size:1.0625rem;opacity:.85}
+.modes{margin-top:4rem}
+.modes h3:first-child{margin-top:0}
+
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem 4rem;margin-top:3.4rem}
 .facts p{margin-top:.5rem;max-width:48ch}
 
