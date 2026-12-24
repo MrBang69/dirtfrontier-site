@@ -24,8 +24,7 @@ a{color:var(--y)}
 .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
 .stripe{height:14px;background:repeating-linear-gradient(-45deg,var(--y) 0 18px,var(--k) 18px 36px)}
 .hero{position:relative;min-height:88vh;display:grid;place-items:center;text-align:center;background:linear-gradient(rgba(23,18,14,.35),rgba(23,18,14,.85)),url(img/hero.webp) center/cover;padding:48px 20px}
-.hero img.logo{width:min(560px,86vw);margin:0 auto 18px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.6))}
-.tag{font-size:clamp(20px,3.4vw,30px);font-weight:800;color:var(--y);text-transform:uppercase;letter-spacing:.04em}
+.hero img.logo{width:min(420px,76vw);margin:0 auto 18px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.6))}
 .sub{max-width:640px;margin:14px auto 28px;font-size:1.1rem;text-shadow:0 1px 8px #000}
 .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .btn{display:inline-block;padding:14px 28px;border-radius:8px;font-weight:800;text-decoration:none;text-transform:uppercase;letter-spacing:.04em;border:3px solid var(--k)}
@@ -43,7 +42,7 @@ h2{font-size:clamp(26px,4vw,38px);color:var(--y);text-transform:uppercase;margin
 .card h3{color:var(--o);margin-bottom:6px;font-size:1.1rem}
 .card p{color:var(--mu);font-size:.97rem}
 .alt{background:#1e1812}
-.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .shots img{border-radius:10px;border:1px solid #382c20;width:100%}
 .shots .wide{grid-column:1/-1}
 figcaption{font-size:.85rem;color:var(--mu);margin-top:6px}
@@ -56,8 +55,7 @@ footer a{margin:0 10px}
 <body>
 <header class="hero">
   <div>
-    <h1><img class="logo" src="img/logo.webp" width="900" height="581" alt="Dirt Frontier"></h1>
-    <p class="tag">Heavy Equipment Sandbox</p>
+    <h1><img class="logo" src="img/logo.webp" width="900" height="905" alt="Dirt Frontier: Heavy Duty Sandbox"></h1>
     <p class="sub">Dig it. Haul it. Get paid. Run an earthmoving company with excavators, dozers, loaders and dump trucks, in a ground simulation that behaves like real life.</p>
     <div class="btns">
       <span class="btn p off" role="link" aria-disabled="true" tabindex="-1">Coming Soon on Steam</span>
@@ -90,6 +88,7 @@ footer a{margin:0 10px}
     <h2>The fleet</h2>
     <p class="lead">Every machine burns diesel, so watch the fuel gauge.</p>
     <div class="shots">
+      <figure><img src="img/excavator.webp" width="900" height="600" loading="lazy" alt="Excavator"><figcaption>Excavator</figcaption></figure>
       <figure><img src="img/dozer.webp" width="900" height="600" loading="lazy" alt="Dozer"><figcaption>Dozer</figcaption></figure>
       <figure><img src="img/dump-truck.webp" width="900" height="600" loading="lazy" alt="Dump truck"><figcaption>Dump truck</figcaption></figure>
       <figure><img src="img/loader.webp" width="900" height="600" loading="lazy" alt="Wheel loader"><figcaption>Wheel loader</figcaption></figure>

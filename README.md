@@ -5,7 +5,7 @@ Static one-page site for https://dirtfrontier.com, served by GitHub Pages (branc
 Edit before launch: the Steam link (`store.steampowered.com`) in `index.html` (search the TODO comments). Swap the renders in `img/` for real gameplay screenshots. Do not delete `CNAME`.
 
 ## Swapping the logo
-Replace `img/logo.webp` (shown in the hero, `index.html` line ~57, 900x478) with the new logo, same file name and roughly the same aspect ratio. Also update `img/favicon.png` (small icon) and `img/og.jpg` (social share image, 1200x630) if they show the old logo.
+Replace `img/logo.webp` (shown in the hero, `index.html` line ~57, 900x905) with the new logo under the same file name; if its shape differs, change `width` and `height` there too. Also update `img/favicon.png` (small icon) and `img/og.jpg` (social share image, 1200x630) if they show the old logo.
 
 ## DNS for dirtfrontier.com (at the registrar)
 | Type | Host | Value |
